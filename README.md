@@ -1,3 +1,20 @@
+<h1 align="center">🏥 NHS Hospital Performance Analysis</h1>
+
+<h3 align="center">📊 Part 1: Waiting List Performance</h3>
+
+<p align="center">
+  Analysing NHS England Referral to Treatment (RTT) waiting list data using SQL, PostgreSQL and Power BI.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Visualisation-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+  <img src="https://img.shields.io/badge/Documentation-GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+---
+
+
 # Table of Contents
 
 1. [Introduction](#1-introduction)
@@ -15,7 +32,7 @@
 </br>
 </br>
 
-# 1. Introduction
+# 1. Introduction 👋
 
 This project explores NHS hospital waiting-list performance in England using publicly available data from NHS England. The analysis focuses on Referral to Treatment (RTT) waiting lists between March 2025 and March 2026, using SQL and Power BI to identify trends, compare performance and highlight areas of concern.
 
@@ -28,7 +45,7 @@ The project demonstrates the use of SQL for data analysis and Power BI for trans
 </br>
 </br>
 
-# 2.  Background
+# 2.  Background 🎯
 
 
 Referral to Treatment (RTT) waiting times measure the time patients wait from referral to consultant-led treatment within the NHS. The waiting-list data used in this project records incomplete pathways, representing patients who are still waiting for treatment at the end of each reporting month.
@@ -46,7 +63,7 @@ By examining these measures at national, trust and specialty level, the project 
 </br>
 </br>
 
-# 3. Project Objectives
+# 3. Project Objectives 🔍
 
 The main objectibves of this project were to:
 
@@ -59,7 +76,7 @@ The main objectibves of this project were to:
 </br>
 </br>
 
-# 4. Tools and Technologies
+# 4. Tools and Technologies 🛠️
 
 Below are the tools and technologies used in the making of this project:
 
@@ -75,9 +92,9 @@ Below are the tools and technologies used in the making of this project:
 </br>
 </br>
 
-## 5. Dataset & Data Preparation
+## 5. Dataset & Data Preparation 📂
 
-### **5.1 - Data Source**
+### **5.1 - Data Source 🌐**
 
 The data used in this project was obtained from [NHS England – Referral to Treatment (RTT) Waiting Times Statistics](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/).
 
@@ -98,7 +115,7 @@ The data includes key measures such as:
 
 The 13 monthly datasets were combined to enable comparisons over time, rather than analysing each month independently.
 
-### **5.3 - Data Cleaning**
+### **5.3 - Data Cleaning 🧹**
 
 Before importing the datasets into PostgreSQL, several preparation steps were carried out to ensure consistency and compatibility.
 
@@ -109,7 +126,7 @@ Before importing the datasets into PostgreSQL, several preparation steps were ca
 
 Following preparation, all 13 monthly datasets were imported into a single PostgreSQL table.
 
-### **5.4- Database Structure**
+### **5.4 - Database Structure 🗄️**
 
 The cleaned data was stored in a PostgreSQL table named `stg_waiting_list`, containing 120 columns.
 
@@ -138,7 +155,7 @@ For national and trust-level analysis, the aggregate treatment-function code `C_
 </br>
 </br>
 
-# 6. Analysis and Key Findings
+# 6. Analysis and Key Findings 📈
 
 The analysis was divided into three areas to investigate NHS waiting-list performance at national, provider and specialty level. A total of 9 analytical questions were explored using SQL to identify national trends, compare individual NHS trusts and examine differences across medical specialties.
 
@@ -218,7 +235,7 @@ Overall, the project demonstrates the importance of examining waiting-list perfo
 </br>
 </br>
 
-# 7. Power BI Dashboard
+# 7. Power BI Dashboard 📊
 
 ### **7.1 Dashboard Overview**
 
@@ -255,10 +272,15 @@ Interactive features allow users to explore the data through filters and slicers
 
 ![Specialty Analysis Dashboard](images/methodology.png)
 
+You can find the Dashboard here:
+
+[Download the Power BI Dashboard (.pbix)](dashboard/1_nhs_hospital_waiting_times.pbix)
+
+
 </br>
 </br>
 
-# 8. SQL Analysis
+# 8. SQL Analysis 💻
 
 PostgreSQL was used to query and analyse the combined NHS waiting-list dataset. A total of 9 analytical queries were developed across three areas: national waiting-list trends, trust-level performance and specialty-level analysis.
 
@@ -301,7 +323,7 @@ The query results are provided as CSV files, allowing the outputs of the analysi
 </br>
 </br>
 
-# 9. Key Learnings
+# 9. Key Learnings 🧠
 
 Working on this project provided practical experience in taking raw data through the stages of data preparation, SQL analysis and visualisation. It also helped develop my understanding of NHS waiting-list data and the importance of selecting appropriate measures when comparing performance.
 
@@ -326,7 +348,7 @@ Overall, the project strengthened my ability to work through the full data analy
 </br>
 </br>
 
-# 10. Conclusions
+# 10. Conclusions 📝
 
 This project analysed NHS referral-to-treatment waiting-list performance across England between March 2025 and March 2026, using PostgreSQL for data analysis and Power BI to present the findings.
 
@@ -341,7 +363,7 @@ Overall, the project demonstrates how SQL and Power BI can be used together to t
 </br>
 </br>
 
-# 11. Future  Improvements
+# 11. Future  Improvements 🚀
 
 The current project focuses on NHS referral-to-treatment waiting-list performance. However, waiting-list figures alone do not provide a complete picture of hospital performance. Further analysis could incorporate additional NHS datasets to explore hospital activity and service pressures.
 
