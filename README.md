@@ -15,19 +15,19 @@
 ---
 
 
-# Table of Contents
+# Table of Contents 📑
 
-1. [Introduction](#1-introduction)
-2. [Background](#2-background)
-3. [Project Objectives](#3-project-objectives)
-4. [Tools and Technologies](#4-tools-and-technologies)
-5. [Dataset & Data Preparation](#5-dataset--data-preparation)
-6. [Analysis and Key Findings](#6-analysis-and-key-findings)
-7. [Power BI Dashboard](#7-power-bi-dashboard)
-8. [SQL Analysis](#8-sql-analysis)
-9. [Key Learnings](#9-key-learnings)
-10. [Conclusions](#10-conclusions)
-11. [Future Improvements](#11-future-improvements)
+1. [Introduction](#1-introduction-)
+2. [Background](#2-background-)
+3. [Project Objectives](#3-project-objectives-)
+4. [Tools and Technologies](#4-tools-and-technologies-)
+5. [Dataset & Data Preparation](#5-dataset--data-preparation-)
+6. [Analysis and Key Findings](#6-analysis-and-key-findings-)
+7. [Power BI Dashboard](#7-power-bi-dashboard-)
+8. [SQL Analysis](#8-sql-analysis-)
+9. [Key Learnings](#9-key-learnings-)
+10. [Conclusions](#10-conclusions-)
+11. [Future Improvements](#11-future-improvements-)
 
 </br>
 </br>
@@ -45,7 +45,7 @@ The project demonstrates the use of SQL for data analysis and Power BI for trans
 </br>
 </br>
 
-# 2.  Background 🎯
+# 2. Background 🎯
 
 
 Referral to Treatment (RTT) waiting times measure the time patients wait from referral to consultant-led treatment within the NHS. The waiting-list data used in this project records incomplete pathways, representing patients who are still waiting for treatment at the end of each reporting month.
@@ -92,7 +92,7 @@ Below are the tools and technologies used in the making of this project:
 </br>
 </br>
 
-## 5. Dataset & Data Preparation 📂
+# 5. Dataset & Data Preparation 📂
 
 ### **5.1 - Data Source 🌐**
 
@@ -363,7 +363,7 @@ Overall, the project demonstrates how SQL and Power BI can be used together to t
 </br>
 </br>
 
-# 11. Future  Improvements 🚀
+# 11. Future Improvements 🚀
 
 The current project focuses on NHS referral-to-treatment waiting-list performance. However, waiting-list figures alone do not provide a complete picture of hospital performance. Further analysis could incorporate additional NHS datasets to explore hospital activity and service pressures.
 
