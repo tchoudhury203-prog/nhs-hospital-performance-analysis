@@ -247,7 +247,7 @@ Interactive features allow users to explore the data through filters and slicers
 
 ![Trust Performance Dashboard](images/trust_performance.png)
 
-### **7.5 Speciality Analysis**
+### **7.5 Specialty Analysis**
 
 ![Specialty Analysis Dashboard](images/specialty_analysis.png)
 
